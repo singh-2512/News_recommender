@@ -1,15 +1,7 @@
----
-title: Editorial Intelligence Engine
-emoji: 📰
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-sdk_version: 1.45.1
-app_file: dashboard.py
-pinned: false
----
+# MIND news recommender
 
-# Editorial Intelligence Engine: MIND news recommender
+**A news recommendation service: candidate retrieval, LightGBM LambdaRank ranking and post-ranking
+behind a FastAPI API with Redis caching, built for the Microsoft MIND dataset with leakage-tested features.**
 
 A locally runnable news recommendation project built on the **Microsoft MIND** dataset. It has two parts:
 
